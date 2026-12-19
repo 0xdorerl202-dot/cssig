@@ -4,6 +4,8 @@ A Solana wallet page with no JavaScript. The Ed25519 signature is computed by
 the browser's style engine: SHA-512, curve arithmetic over 2^255 - 19, base58,
 all of it is CSS.
 
+Live demo: https://0xdorerl202-dot.github.io/cssig/ (devnet, public test key)
+
 ![demo](docs/demo.gif)
 
 The page has a Content Security Policy of `default-src 'none'` plus its own
